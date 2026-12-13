@@ -1,0 +1,16 @@
+# Learner-generated key material and client configs
+out/
+state/
+*.key
+*.psk
+*.conf.local
+
+# Do not ignore the example templates
+!templates/*.tmpl
+
+# OS / editor / harness noise
+.DS_Store
+.shadow/
+__pycache__/
+*.pyc
+.venv/

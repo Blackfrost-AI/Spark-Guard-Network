@@ -1,0 +1,16 @@
+# /etc/wireguard/wg1.conf — Spark as the lab hub
+# One [Interface] section, then one [Peer] section per device.
+# Generate keys with:
+#   wg genkey | tee private.key | wg pubkey > public.key
+
+[Interface]
+Address = 10.90.0.1/24
+ListenPort = 51821
+PrivateKey = SERVER_PRIVATE_KEY
+MTU = 1420
+
+# Required so the hub can pass traffic between peers.
+# The install script writes this as /etc/sysctl.d/99-spark-wg-lab.conf too.
+# net.ipv4.ip_forward=1
+
+# Peer blocks are appended by scripts/add-peer.sh. Do not invent keys here.
