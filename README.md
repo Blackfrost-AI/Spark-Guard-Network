@@ -34,7 +34,7 @@ overlay `10.80.0.0/16`.
 ## Quick start
 
 ```bash
-git clone <your-repo-url> Spark-Guard-Network
+git clone https://github.com/Blackfrost-AI/Spark-Guard-Network.git
 cd Spark-Guard-Network
 sudo ./scripts/install-hub.sh
 # Note the printed LAN endpoint, e.g. 10.0.0.31:51821
